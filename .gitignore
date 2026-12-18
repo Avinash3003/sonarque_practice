@@ -43,3 +43,4 @@ mlflow.db
 mlruns/
 **/mlruns/
 test-reports/
+data/*.docx
