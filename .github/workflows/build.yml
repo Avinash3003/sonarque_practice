@@ -1,0 +1,27 @@
+name: Build
+
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: 'Select a name'
+        required: true
+        type: choice
+        options:
+          - Avinash
+          - Alice
+          - Bob
+      age:
+        description: 'Enter age'
+        required: true
+        type: number
+
+jobs:
+  print-inputs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print name and age
+        run: |
+          echo "Name: ${{ inputs.name }}"
+          echo "Age: ${{ inputs.age }}"
+
